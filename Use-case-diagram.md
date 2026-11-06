@@ -1,0 +1,1 @@
+![Use case diagram](https://github.com/user-attachments/assets/10980d80-f6f5-4189-887f-d12b78825e76)
