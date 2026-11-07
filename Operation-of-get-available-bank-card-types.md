@@ -6,6 +6,9 @@
 - **Transformer:**
   - `BankCardTransformer`
 - **Response:**
+  - Body: `[{id: int, type: string}, ...]`
+  - Headers:
+    - Content-Type: `application/json`
   - HttpStatus: 200
 - **Data storage READ:**
   - Get available bank card types
