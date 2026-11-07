@@ -16,11 +16,11 @@
 > **Endpoint request example:**
 
 ```
-
+curl --header "Accept: application/json" --request GET http://localhost:8080/bank-cards
 ```
 
 > **Endpoint response example:**
 
 ```
-
+[{"id":1,"type":"Debit card"},{"id":2,"type":"Credit card"},{"id":3,"type":"Prepaid card"},{"id":4,"type":"Virtual card"}]
 ```
