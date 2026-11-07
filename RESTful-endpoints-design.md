@@ -3,9 +3,12 @@
 ***
 
 * BankCardController
+  - Get available bank card types
 
 * BankTransactionController
+  - Get available bank transaction types
 
 * CustomerController
 
 * LoanController
+  - Get available loan types
