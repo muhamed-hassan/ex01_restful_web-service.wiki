@@ -18,4 +18,4 @@
   - Update customer information
 
 * LoanController
-  - Get available loan types
+  - [Get available loan types](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-get-available-loan-types)
