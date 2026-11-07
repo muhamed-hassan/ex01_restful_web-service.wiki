@@ -9,6 +9,13 @@
   - Get available bank transaction types
 
 * CustomerController
+  - Open bank account
+  - Issue bank card
+  - Borrow loan
+  - Initiate transaction
+  - Get detailed view of customer information
+  - Get update view of customer information
+  - Update customer information
 
 * LoanController
   - Get available loan types
