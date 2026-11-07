@@ -1,3 +1,7 @@
+![502558444-598c03ee-fda1-4105-a848-ca1eb03b985d](https://github.com/user-attachments/assets/a85d8717-dba8-4f54-9a46-23fe17cc31b9)
+
+***
+
 - **Controller:** `BankCardController`
 - **GET**  `/bank-cards`
 - **Request:**
