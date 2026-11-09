@@ -10,8 +10,10 @@
     - the customer has to select the desired bank card type to get its id later using the frontend.
 - **Request:**
   - Body: `{dateOfIssuance: text}`
+    - Constraints `CustomerValidator::validateNewBankCardCreateModel(newBankCardCreateModel: NewBankCardCreateModel)`
       - `joinedOn` 
-        - is invalid => Pattern `yyyy-MM-dd` "TODO: needs validation on the required pattern"
+        - is required
+        - is invalid => Pattern `yyyy-MM-dd`
         - **Note:** dateOfIssuance will be entered from the frontend side using the code not a human.
   - Headers:
     - Content-Type: `application/json`
