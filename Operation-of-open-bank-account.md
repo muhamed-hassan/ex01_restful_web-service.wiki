@@ -1,0 +1,49 @@
+- **Controller:** `CustomerController`
+- **POST**  `/customers`
+- **Request:**
+  - Body: `{name: text, nationalId: text, dateOfBirth: text, mobile: text, email: text, mailingAddress: text, balance: float, joinedOn: text}`
+    - Constraints `CustomerValidator::validateCustomerCreateModel(customerCreateModel: CustomerCreateModel)`
+      - `name` 
+        - is required
+        - is invalid => Pattern `[a-zA-Z\\ ]{5,250}`
+      - `nationalId` 
+        - is required
+        - is invalid => Pattern `[0-9]{14}`
+      - `dateOfBirth` 
+        - is required 
+        - is invalid => Pattern `yyyy-MM-dd`
+      - `mobile` 
+        - is required
+        - is invalid => Pattern `(07)[0-9]{9}`
+      - `email` 
+        - is required
+        - is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
+      - `mailingAddress` 
+        - is required
+        - is invalid => Pattern `[a-zA-Z0-9-,\\ ]{15,250}`
+      - `balance` 
+        - is required 
+        - is invalid => 
+      - `joinedOn` 
+        - is required 
+        - is invalid => Pattern `yyyy-MM-dd`
+  - Headers:
+    - Content-Type: `application/json`
+- **Transformer**
+  - CustomerTransformer
+- **Response:**
+  - HttpStatus: 201 
+- **Data storage WRITE:**
+  - Open bank account
+
+> **Endpoint request example:**
+
+```
+curl --data "{ \"name\": \"Ethan hunt\", \"nationalId\": \"99996999580000\", \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.2020@gmail.com\", \"mailingAddress\": \"55a High Street, Hedge End, SOUTHAMPTON, SO55 4NG\", \"dateOfBirth\": \"1980-03-01\", \"balance\": \"1000\", \"joinedOn\": \"2019-06-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers
+```
+
+> **Endpoint response example:**
+
+```
+Http status CREATED 201
+```
