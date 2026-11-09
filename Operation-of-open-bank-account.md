@@ -1,3 +1,7 @@
+![536651019-329b493a-e6b3-4c88-bcd3-4c298f638b04](https://github.com/user-attachments/assets/b817e12b-feac-4b79-bc80-5b52299b9e59)
+
+***
+
 - **Controller:** `CustomerController`
 - **POST**  `/customers`
 - **Request:**
