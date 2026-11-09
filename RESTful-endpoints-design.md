@@ -9,7 +9,7 @@
   - [Get available bank transaction types](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-get-available-bank-transaction-types)
 
 * CustomerController
-  - Open bank account
+  - [Open bank account](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-open-bank-account)
   - Issue bank card
   - Borrow loan
   - Initiate transaction
