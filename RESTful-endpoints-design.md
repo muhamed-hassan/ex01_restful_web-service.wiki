@@ -10,7 +10,7 @@
 
 * CustomerController
   - [Open bank account](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-open-bank-account)
-  - Issue bank card
+  - [Issue bank card](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-issue-bank-card)
   - Borrow loan
   - Initiate transaction
   - Get detailed view of customer information
