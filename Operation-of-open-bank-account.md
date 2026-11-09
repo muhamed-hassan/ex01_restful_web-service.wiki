@@ -23,10 +23,12 @@
         - is invalid => Pattern `[a-zA-Z0-9-,\\ ]{15,250}`
       - `balance` 
         - is required 
-        - is invalid => 
+        - is invalid when it does not equal to 1000
+        - **Note:** balance will be entered manually as a value of 1,000 £.
       - `joinedOn` 
         - is required 
         - is invalid => Pattern `yyyy-MM-dd`
+        - **Note:** joinedOn will be entered from the frontend side using the code not a human.
   - Headers:
     - Content-Type: `application/json`
 - **Transformer**
