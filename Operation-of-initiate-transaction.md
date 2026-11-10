@@ -18,7 +18,8 @@
         - is invalid => Pattern `yyyy-MM-dd`
         - **Note:** occurredOn will be entered from the frontend side using the code not a human.
       - `accountNumber`
-        - TODO
+        - is required
+        - is invalid => Pattern `[1-9]{1}[0-9]{7}` - a text consisting of 8 digits that does not start with zero
       - `notes`
         - is required
         - is invalid => Pattern `[a-zA-Z0-9-,\\ ]{50,1000}`
@@ -34,7 +35,7 @@
 > **Endpoint request example:**
 
 ```
-curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"accountNumber\": \"TODO\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
+curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"accountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 ```
 
 > **Endpoint response example:**
