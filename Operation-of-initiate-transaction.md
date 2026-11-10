@@ -9,7 +9,7 @@
   - bankTransactionTypeId => int32
     -  the customer has to select the desired bank transaction type to get its id later using the frontend.
 - **Request:**
-  - Body: `{amount: float, occurredOn: text, accountNumber: text, notes: text}`
+  - Body: `{amount: float, occurredOn: text, beneficiaryAccountNumber: text, notes: text}`
     - Constraints `CustomerValidator::validateNewTransactionCreateModel(newTransactionCreateModel: NewTransactionCreateModel)`
       - `amount`
         - Amount should be a positive value.
@@ -17,7 +17,7 @@
         - is required
         - is invalid => Pattern `yyyy-MM-dd`
         - **Note:** occurredOn will be entered from the frontend side using the code not a human.
-      - `accountNumber`
+      - `beneficiaryAccountNumber`
         - is required
         - is invalid => Pattern `[1-9]{1}[0-9]{7}` - a text consisting of 8 digits that does not start with zero
       - `notes`
@@ -35,7 +35,7 @@
 > **Endpoint request example:**
 
 ```
-curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"accountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
+curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"beneficiaryAccountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 ```
 
 > **Endpoint response example:**
