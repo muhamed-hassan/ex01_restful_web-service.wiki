@@ -52,17 +52,17 @@ curl --data "{ \"amount\": 12000, \"borrowingDate\": \"2026-08-09\" }" --header 
 
 ```
 
-**ADD: \"accountNumber\": \"TODO\"** later upon refactoring the code.
+**ADD: \"accountNumber\": \"57209461\"** later upon refactoring the code.
 
-curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"beneficiaryId\": 51, \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
+curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"accountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2020-12-05\", \"beneficiaryId\": 51, \"notes\": \"WITHDRAWAL - 2 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2020-12-05\", \"accountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 2 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
 
 curl --data "{ \"amount\": 1000, \"occurredOn\": \"2021-01-02\", \"beneficiaryId\": 30, \"notes\": \"TRANSFER - 3 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 
 curl --data "{ \"amount\": 1000, \"occurredOn\": \"2022-02-04\", \"beneficiaryId\": 43, \"notes\": \"DEPOSIT - 4 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2023-04-08\", \"beneficiaryId\": 51, \"notes\": \"WITHDRAWAL - 5 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2023-04-08\", \"accountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 5 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
 
 curl --data "{ \"amount\": 1000, \"occurredOn\": \"2024-05-09\", \"beneficiaryId\": 32, \"notes\": \"TRANSFER - 6 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 
