@@ -58,15 +58,15 @@ curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"accountNumbe
 
 curl --data "{ \"amount\": 1000, \"occurredOn\": \"2020-12-05\", \"accountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 2 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2021-01-02\", \"beneficiaryId\": 30, \"notes\": \"TRANSFER - 3 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2021-01-02\", \"accountNumber\": \"86354275\", \"notes\": \"TRANSFER - 3 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2022-02-04\", \"beneficiaryId\": 43, \"notes\": \"DEPOSIT - 4 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2022-02-04\", \"accountNumber\": \"15457788\", \"notes\": \"DEPOSIT - 4 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 
 curl --data "{ \"amount\": 1000, \"occurredOn\": \"2023-04-08\", \"accountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 5 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2024-05-09\", \"beneficiaryId\": 32, \"notes\": \"TRANSFER - 6 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2024-05-09\", \"accountNumber\": \"70986175\", \"notes\": \"TRANSFER - 6 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2025-07-13\", \"beneficiaryId\": 34, \"notes\": \"TRANSFER - 7 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2025-07-13\", \"accountNumber\": \"77241634\", \"notes\": \"TRANSFER - 7 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 ```
 
 ### get customer information
