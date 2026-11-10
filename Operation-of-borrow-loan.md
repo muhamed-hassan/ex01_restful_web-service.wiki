@@ -1,0 +1,36 @@
+
+***
+
+- **Controller:** `CustomerController`
+- **POST**  `/customers/{customerId}/new-loans/{loanTypeId}`
+  - customerId => int32
+    - customerId is given from the stored information of the logged-in customer that resides in the frontend side.
+  - bankCardTypeId => int32
+    - the customer has to select the desired bank card type to get its id later using the frontend.
+- **Request:**
+  - Body: `{dateOfIssuance: text}`
+    - Constraints `CustomerValidator::validateNewBankCardCreateModel(newBankCardCreateModel: NewBankCardCreateModel)`
+      - `joinedOn` 
+        - is required
+        - is invalid => Pattern `yyyy-MM-dd`
+        - **Note:** dateOfIssuance will be entered from the frontend side using the code not a human.
+  - Headers:
+    - Content-Type: `application/json`
+- **Transformer**
+  - IssuedBankCardTransformer
+- **Response:**
+  - HttpStatus: 201 
+- **Data storage WRITE:**
+  - Borrow loan
+
+> **Endpoint request example:**
+
+```
+curl --data "{ \"amount\": 5000, \"borrowingDate\": \"2021-04-05\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-loans/2
+```
+
+> **Endpoint response example:**
+
+```
+Http status CREATED 201
+```
