@@ -51,6 +51,9 @@ curl --data "{ \"amount\": 12000, \"borrowingDate\": \"2026-08-09\" }" --header 
 ### do a banking transaction as a registered customer ✅
 
 ```
+
+**ADD: \"accountNumber\": \"TODO\"** later upon refactoring the code.
+
 curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"beneficiaryId\": 51, \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 
 curl --data "{ \"amount\": 1000, \"occurredOn\": \"2020-12-05\", \"beneficiaryId\": 51, \"notes\": \"WITHDRAWAL - 2 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
