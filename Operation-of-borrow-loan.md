@@ -5,19 +5,21 @@
 - **POST**  `/customers/{customerId}/new-loans/{loanTypeId}`
   - customerId => int32
     - customerId is given from the stored information of the logged-in customer that resides in the frontend side.
-  - bankCardTypeId => int32
-    - the customer has to select the desired bank card type to get its id later using the frontend.
+  - loanTypeId => int32
+    -  the customer has to select the desired loan type to get its id later using the frontend.
 - **Request:**
-  - Body: `{dateOfIssuance: text}`
-    - Constraints `CustomerValidator::validateNewBankCardCreateModel(newBankCardCreateModel: NewBankCardCreateModel)`
-      - `joinedOn` 
+  - Body: `{amount: float, borrowingDate: text}`
+    - Constraints `CustomerValidator::validateNewLoanCreateModel(newLoanCreateModel: NewLoanCreateModel)`
+      - `amount`
+        - Amount should be a positive value.
+      - `borrowingDate` 
         - is required
         - is invalid => Pattern `yyyy-MM-dd`
-        - **Note:** dateOfIssuance will be entered from the frontend side using the code not a human.
+        - **Note:** borrowingDate will be entered from the frontend side using the code not a human.
   - Headers:
     - Content-Type: `application/json`
 - **Transformer**
-  - IssuedBankCardTransformer
+  - TODO
 - **Response:**
   - HttpStatus: 201 
 - **Data storage WRITE:**
