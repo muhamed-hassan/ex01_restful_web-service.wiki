@@ -1,3 +1,4 @@
+![p3HjAFU](https://github.com/user-attachments/assets/080ed187-231c-41cb-9c46-e4aa2afa38bb)
 
 ***
 
@@ -19,7 +20,7 @@
   - Headers:
     - Content-Type: `application/json`
 - **Transformer**
-  - TODO
+  - LoanTransformer
 - **Response:**
   - HttpStatus: 201 
 - **Data storage WRITE:**
