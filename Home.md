@@ -52,21 +52,19 @@ curl --data "{ \"amount\": 12000, \"borrowingDate\": \"2026-08-09\" }" --header 
 
 ```
 
-**ADD: \"accountNumber\": \"57209461\"** later upon refactoring the code.
+curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"beneficiaryAccountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 
-curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"accountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2020-12-05\", \"beneficiaryAccountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 2 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2020-12-05\", \"accountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 2 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2021-01-02\", \"beneficiaryAccountNumber\": \"86354275\", \"notes\": \"TRANSFER - 3 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2021-01-02\", \"accountNumber\": \"86354275\", \"notes\": \"TRANSFER - 3 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2022-02-04\", \"beneficiaryAccountNumber\": \"15457788\", \"notes\": \"DEPOSIT - 4 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2022-02-04\", \"accountNumber\": \"15457788\", \"notes\": \"DEPOSIT - 4 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2023-04-08\", \"beneficiaryAccountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 5 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2023-04-08\", \"accountNumber\": \"57209461\", \"notes\": \"WITHDRAWAL - 5 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/2
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2024-05-09\", \"beneficiaryAccountNumber\": \"70986175\", \"notes\": \"TRANSFER - 6 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2024-05-09\", \"accountNumber\": \"70986175\", \"notes\": \"TRANSFER - 6 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
-
-curl --data "{ \"amount\": 1000, \"occurredOn\": \"2025-07-13\", \"accountNumber\": \"77241634\", \"notes\": \"TRANSFER - 7 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
+curl --data "{ \"amount\": 1000, \"occurredOn\": \"2025-07-13\", \"beneficiaryAccountNumber\": \"77241634\", \"notes\": \"TRANSFER - 7 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/3
 ```
 
 ### get customer information
