@@ -13,7 +13,7 @@
   - [Issue bank card](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-issue-bank-card)
   - [Borrow loan](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-borrow-loan)
   - [Initiate transaction](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-initiate-transaction)
-  - Get detailed view of customer information
+  - [Get detailed view of customer information](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-get-detailed-view-of-customer-information)
   - Get update view of customer information
   - Update customer information
 
