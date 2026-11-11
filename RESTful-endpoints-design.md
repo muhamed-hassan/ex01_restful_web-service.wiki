@@ -19,3 +19,8 @@
 
 * LoanController
   - [Get available loan types](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-get-available-loan-types)
+
+***
+
+![524734466](https://github.com/user-attachments/assets/8e4fed16-2fe0-432a-8446-d4a4421722eb)
+
