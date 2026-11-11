@@ -80,3 +80,7 @@ curl --data "{ \"amount\": 1000, \"occurredOn\": \"2025-07-13\", \"beneficiaryAc
 ```
 curl --data "{ \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.work@gmail.com\", \"mailingAddress\": \"Westminster, London SW1A 1AA\" }" --header "Content-Type: application/json" --request PUT http://localhost:8080/customers/51
 ```
+
+***
+
+![spider-man-superhero](https://github.com/user-attachments/assets/81046992-0a69-4de1-baf1-f21e33efb79b)
