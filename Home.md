@@ -82,5 +82,12 @@ curl --data "{ \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.work@gmail.c
 ```
 
 ***
+***
+
+# Future possible work in frontend as a practice: ⏳
+
+Building web-frontend 🖥️ and mobile-frontend 📱 (tablet).
+
+***
 
 ![spider-man-superhero](https://github.com/user-attachments/assets/81046992-0a69-4de1-baf1-f21e33efb79b)
