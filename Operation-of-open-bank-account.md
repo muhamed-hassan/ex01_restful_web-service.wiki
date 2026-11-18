@@ -42,13 +42,13 @@
 - **Data storage WRITE:**
   - Open bank account
 
-> **Endpoint request example:**
+> **Endpoint request example:** ✅
 
 ```
 curl --data "{ \"name\": \"Ethan hunt\", \"nationalId\": \"99996999580000\", \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.2020@gmail.com\", \"mailingAddress\": \"55a High Street, Hedge End, SOUTHAMPTON, SO55 4NG\", \"dateOfBirth\": \"1980-03-01\", \"balance\": \"1000\", \"joinedOn\": \"2019-06-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers
 ```
 
-> **Endpoint response example:**
+> **Endpoint response example:** ✅
 
 ```
 Http status CREATED 201
@@ -56,7 +56,7 @@ Http status CREATED 201
 
 ***
 
-# Sample of triggering validation:
+# Sample of triggering validation: ❌
 
 ```
 curl --data "{ \"name\": \"Ethan hunt55\", \"nationalId\": \"9996999580000\", \"mobile\": \"xx700955503\", \"email\": \"ethan.hunt.2020**gmail.com\", \"mailingAddress\": \"*55a High Street, Hedge End, SOUTHAMPTON, SO55 4NG\", \"dateOfBirth\": \"200p-03-01\", \"balance\": \"500\", \"joinedOn\": \"20*k-06-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers
