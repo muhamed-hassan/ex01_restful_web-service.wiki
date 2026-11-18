@@ -53,3 +53,14 @@ curl --data "{ \"name\": \"Ethan hunt\", \"nationalId\": \"99996999580000\", \"m
 ```
 Http status CREATED 201
 ```
+
+***
+
+# Sample of triggering validation:
+
+```
+curl --data "{ \"name\": \"Ethan hunt55\", \"nationalId\": \"9996999580000\", \"mobile\": \"xx700955503\", \"email\": \"ethan.hunt.2020**gmail.com\", \"mailingAddress\": \"*55a High Street, Hedge End, SOUTHAMPTON, SO55 4NG\", \"dateOfBirth\": \"200p-03-01\", \"balance\": \"500\", \"joinedOn\": \"20*k-06-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers
+
+
+{"name":"Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 250 characters.","nationalId":"National ID contains invalid characters which shall contain 14 digits only.","mobile":"Mobile contains invalid characters which shall be in the form of 07123456789.","email":"Email format is invalid.","mailingAddress":"Mailing address contains invalid characters which shall contain alphanumeric characters with minimum of 15 characters and maximum of 500 characters.","dateOfBirth":"Date of birth contains invalid characters which shall be in the form of yyyy-MM-dd.","balance":"Initial balance should be 1,000.0 £","joinedOn":"Date of joining-on contains invalid characters which shall be in the form of yyyy-MM-dd."}
+```
