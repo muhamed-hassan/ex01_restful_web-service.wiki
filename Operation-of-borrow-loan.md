@@ -26,14 +26,24 @@
 - **Data storage WRITE:**
   - Borrow loan
 
-> **Endpoint request example:**
+> **Endpoint request example:** ✅
 
 ```
 curl --data "{ \"amount\": 5000, \"borrowingDate\": \"2021-04-05\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-loans/2
 ```
 
-> **Endpoint response example:**
+> **Endpoint response example:** ✅
 
 ```
 Http status CREATED 201
+```
+
+***
+
+# Sample of triggering validation: ❌
+
+```
+curl --data "{ \"amount\": -5000, \"borrowingDate\": \"20xx-04-05\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/27/new-loans/2
+
+{"amount":"Amount should be a positive value.","borrowingDate":"Borrowing date contains invalid characters which shall be in the form of yyyy-MM-dd."}
 ```
