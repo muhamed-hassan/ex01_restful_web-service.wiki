@@ -25,14 +25,24 @@
 - **Data storage WRITE:**
   - Update customer information
 
-> **Endpoint request example:**
+> **Endpoint request example:** ✅
 
 ```
 curl --data "{ \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.work@gmail.com\", \"mailingAddress\": \"Westminster, London SW1A 1AA\" }" --header "Content-Type: application/json" --request PUT http://localhost:8080/customers/51
 ```
 
-> **Endpoint response example:**
+> **Endpoint response example:** ✅
 
 ```
 Http status NO-CONTENT 204
+```
+
+***
+
+# Sample of triggering validation: ❌
+
+```
+curl --data "{ \"mobile\": \"07*-*955503\", \"email\": \"ethan.hunt.work^_^gmail.com\", \"mailingAddress\": \"#-#Westminster, London SW1A 1AA\" }" --header "Content-Type: application/json" --request PUT http://localhost:8080/customers/27
+
+{"mobile":"Mobile contains invalid characters which shall be in the form of 07123456789.","email":"Email format is invalid.","mailingAddress":"Mailing address contains invalid characters which shall contain alphanumeric characters with minimum of 15 characters and maximum of 500 characters."}
 ```
