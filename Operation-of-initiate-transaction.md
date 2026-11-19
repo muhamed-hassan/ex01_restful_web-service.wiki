@@ -32,14 +32,24 @@
 - **Data storage WRITE:**
   - Initiate transaction
 
-> **Endpoint request example:**
+> **Endpoint request example:** ✅
 
 ```
 curl --data "{ \"amount\": 10000, \"occurredOn\": \"2020-10-15\", \"beneficiaryAccountNumber\": \"57209461\", \"notes\": \"DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-transactions/1
 ```
 
-> **Endpoint response example:**
+> **Endpoint response example:** ✅
 
 ```
 Http status CREATED 201
+```
+
+***
+
+# Sample of triggering validation: ❌
+
+```
+curl --data "{ \"amount\": -55, \"occurredOn\": \"20xx-10-15\", \"beneficiaryAccountNumber\": \"xx57209461\", \"notes\": \"*-* DEPOSIT - 1 some information about the transaction\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/27/new-transactions/1
+
+{"amount":"Amount should be a positive value.","occurredOn":"Date of occurred-on contains invalid characters which shall be in the form of yyyy-MM-dd.","beneficiaryAccountNumber":"Beneficiary account number contains invalid characters which shall consist of 8 digits.","notes":"Notes contains invalid characters which shall contain alphanumeric characters with minimum of 50 characters and maximum of 1000 characters."}
 ```
