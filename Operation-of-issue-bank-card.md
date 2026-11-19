@@ -24,14 +24,24 @@
 - **Data storage WRITE:**
   - Issue bank card
 
-> **Endpoint request example:**
+> **Endpoint request example:** ✅
 
 ```
 curl --data "{ \"dateOfIssuance\": \"2020-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-bank-cards/1
 ```
 
-> **Endpoint response example:**
+> **Endpoint response example:** ✅
 
 ```
 Http status CREATED 201
+```
+
+***
+
+# Sample of triggering validation: ❌
+
+```
+curl --data "{ \"dateOfIssuance\": \"20xx-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/27/new-bank-cards/1
+
+{"dateOfIssuance":"Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd."}
 ```
