@@ -2,8 +2,6 @@
 
 ***
 
-# `TODO` -> add requests that contains wrong values to test the validators response.
-
 * BankCardController
   - [Get available bank card types](https://github.com/muhamed-hassan/ex01_restful_web-service/wiki/Operation-of-get-available-bank-card-types)
 
