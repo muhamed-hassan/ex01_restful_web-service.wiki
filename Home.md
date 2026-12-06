@@ -69,11 +69,11 @@ curl --data "{ \"amount\": 1000, \"occurredOn\": \"2025-07-13\", \"beneficiaryAc
 
 ### get customer information
 
-* detailed view ✅
+* read only detailed view ✅
   - `curl --header "Accept: application/json" --request GET http://localhost:8080/customers/51/read-only-detailed-view`
 
-* update view for update ✅
-  - `curl --header "Accept: application/json" --request GET http://localhost:8080/customers/51/read-only-view-for-update`
+* read only update view ✅
+  - `curl --header "Accept: application/json" --request GET http://localhost:8080/customers/51/read-only-update-view`
 
 ### update customer information ✅
 
