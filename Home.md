@@ -17,7 +17,7 @@ You have to execute this [batch script](https://github.com/muhamed-hassan/ex01_r
 ### open bank account as a customer, then use the generated id of the customer in the next test cases: ✅
 
 ```
-curl --data "{ \"name\": \"Ethan hunt\", \"nationalId\": \"99996999580000\", \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.2020@gmail.com\", \"mailingAddress\": \"55a High Street, Hedge End, SOUTHAMPTON, SO55 4NG\", \"dateOfBirth\": \"1980-03-01\", \"balance\": \"1000\", \"joinedOn\": \"2019-06-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers
+curl --data "{ \"name\": \"Ethan hunt\", \"nationalId\": \"99996999580000\", \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.2020@gmail.com\", \"mailingAddress\": \"55a High Street, Hedge End, SOUTHAMPTON, SO55 4NG\", \"dateOfBirth\": \"1980-03-01\", \"balance\": 1000, \"joinedOn\": \"2019-06-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers
 ```
 
 ### issue a bank card as a registered customer ✅
