@@ -3,7 +3,7 @@
 ***
 
 - **Controller:** `CustomerController`
-- **GET**  `/customers/{customerId}/read-view-for-update`
+- **GET**  `/customers/{customerId}/read-only-update-view`
   - customerId => int32
     - customerId is given from the stored information of the logged-in customer that resides in the frontend side.
 - **Request:**
@@ -22,7 +22,7 @@
 > **Endpoint request example:**
 
 ```
-curl --header "Accept: application/json" --request GET http://localhost:8080/customers/51/read-view-for-update
+curl --header "Accept: application/json" --request GET http://localhost:8080/customers/51/read-only-update-view
 ```
 
 > **Endpoint response example:**
