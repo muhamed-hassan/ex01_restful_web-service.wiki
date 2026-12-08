@@ -17,9 +17,12 @@
 - **Data storage READ:**
   - Get available bank transaction types
 
+***
+***
+
 # Test case:
 
-> Get available bank transaction types
+> Get available bank transaction types ✅
 
 ```
 curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/bank-transactions
