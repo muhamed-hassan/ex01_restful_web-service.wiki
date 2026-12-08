@@ -24,7 +24,7 @@
 
 # Test case:
 
-> Get update view of customer information
+> Get update view of customer information ✅
 
 ```
 curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/customers/28/read-only-update-view
