@@ -29,7 +29,7 @@
 
 # Test cases:
 
-> Issue bank card
+> Issue bank card ✅
 
 ```
 curl --verbose --data "{ \"dateOfIssuance\": \"2020-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/28/new-bank-cards/1
