@@ -17,9 +17,12 @@
 - **Data storage READ:**
   - Get available loan types
 
+***
+***
+
 # Test case:
 
-> Get available loan types
+> Get available loan types ✅
 
 ```
 curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/loans
