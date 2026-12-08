@@ -24,24 +24,73 @@
 - **Data storage WRITE:**
   - Issue bank card
 
-> **Endpoint request example:** ✅
+***
+***
+
+# Test cases:
+
+> Issue bank card
 
 ```
-curl --data "{ \"dateOfIssuance\": \"2020-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/51/new-bank-cards/1
-```
+curl --verbose --data "{ \"dateOfIssuance\": \"2020-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/28/new-bank-cards/1
 
-> **Endpoint response example:** ✅
-
-```
-Http status CREATED 201
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+* using HTTP/1.x
+> POST /customers/28/new-bank-cards/1 HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 34
+>
+* upload completely sent off: 34 bytes
+< HTTP/1.1 201 Created
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Content-Length: 0
+< Date: Tue, 08 Dec 2026 10:47:30 GMT
+<
+* Connection #0 to host localhost left intact
 ```
 
 ***
 
-# Sample of triggering validation: ❌
+> Issue bank card with invalid inputs to trigger validation messages in an accumulated manner ✅
 
 ```
-curl --data "{ \"dateOfIssuance\": \"20xx-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/27/new-bank-cards/1
+curl --verbose --data "{ \"dateOfIssuance\": \"xx20-01-01\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/customers/28/new-bank-cards/1
 
-{"dateOfIssuance":"Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd."}
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+* using HTTP/1.x
+> POST /customers/28/new-bank-cards/1 HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 34
+>
+* upload completely sent off: 34 bytes
+< HTTP/1.1 400 Bad Request
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Tue, 08 Dec 2026 10:48:36 GMT
+< Connection: close
+<
+{"dateOfIssuance":"Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd."}* shutting down connection #0
 ```
