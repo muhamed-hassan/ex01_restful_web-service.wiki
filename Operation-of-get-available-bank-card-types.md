@@ -17,9 +17,12 @@
 - **Data storage READ:**
   - Get available bank card types
 
-# Test cases:
+***
+***
 
-> Get available bank card types
+# Test case:
+
+> Get available bank card types ✅
 
 ```
 curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/bank-cards
